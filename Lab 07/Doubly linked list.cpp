@@ -1,5 +1,6 @@
 #include <iostream>
 using namespace std;
+//Doubly Linked List
 struct Node{
 	int data;
 	Node *prev;

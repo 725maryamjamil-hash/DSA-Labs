@@ -6,10 +6,10 @@ int main()
 	int arr[100] = {10,20,30,40,50};
 	int position = 3;
 	int value = 100;
-	cout << "Array elements before insertion:" << endl;
+	cout << "Array elements before insertion: ";
 	for(int i=0 ; i<5 ; i++)
 	{
-		cout << arr[i] << endl;
+		cout << arr[i] << "\t";
 	}
 	
 	for (int i=6 ; i>=position ; i--)
@@ -18,10 +18,10 @@ int main()
 	}
 	arr[position-1] = value;
 	
-	cout << "\nArray elements after insertion:" << endl;
+	cout << "\nArray elements after insertion: ";
 	for (int i=0 ; i<6 ; i++)
 	{
-		cout << arr[i] <<endl;
+		cout << arr[i] << "\t";
 	}
 	return 0;
 }

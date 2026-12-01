@@ -1,6 +1,6 @@
 #include <iostream>
 using namespace std;
-
+//Singly Linked List
 // Node structure
 struct Node {
     int data;
